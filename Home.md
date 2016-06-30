@@ -1,1 +1,1 @@
-Welcome to the Web-HOOMI wiki!ㅛㅅ
+Web HOOMI
