@@ -21,4 +21,6 @@
 - 시행착오들
   - [AWS Seoul Region CodeDeploy](https://gist.github.com/LeoHeo/19b122adc2e9a4afa862162ca0f8a4d0)
   - [AWS 시행착오들](https://gist.github.com/LeoHeo/2200538217cfdc0125ca9a1627c6eb8b)
+  - [AWS 초기세팅](https://gist.github.com/LeoHeo/de051388fead2abcded8b89fdb2775ee)
+  - [AWS SSL 세팅](https://gist.github.com/LeoHeo/8196cb25eeb28f2cf96274363777c314)
 - [라이브러리]()
